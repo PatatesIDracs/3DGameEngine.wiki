@@ -20,7 +20,9 @@ For a more advanced simulation you can also change the static and dynamic fricti
 Colliders should be rendered as a green wireframe around the object, if you can't see the wireframe please check the section below on Physics rendering, also if the object has a mesh try rendering it in wireframe mode since it is possible that the collider is too small and it's inside the mesh itself.
 
 #### RigidBody  
+The RigidBody component is what will give the GameObject the possibility to act dynamically in the simulation, this component will take the collider defined in the Collider component and use it to simulate physics and move the GameObject accordingly, note that even though you don't need a collider component to use the RigidBody without it the RigidBody won't have a body to collide and will simply fall to the void.
 
+Right now this component is very simple and it only allow to change it's mass and to make it dynamic or kinematic, setting it as kinematic will make it act as a collider, other dynamic objects will collide with it but they will not affect the kinematic object state.
 
 #### Distance joint   
 
