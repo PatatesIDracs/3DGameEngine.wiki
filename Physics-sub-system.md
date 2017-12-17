@@ -9,8 +9,15 @@ To create a physic simulation in our engine you need to create a GameObject and 
 
 ## Physics Components
 
-#### Collider
 
+#### Collider
+This component will give the GameObject it's physics shape, this shape is what the physics simulation will use to move the object around and apply forces to them, note that the collider just gives the shape and by itself won't simulate physics, without a RigidBody it will simply act as a static immovable wall for other physics objects.
+
+When you add a new collider to the GameObject (use the AddComponent button on properties window) it will generate a basic sphere collider for the GameObject, you must edit it to match your needs.     
+The first parameter will allow you to change it's basic shape (sphere, capsule or box), once you have the basic shape you may modify its position, angle and radius to match the shape you want, if you need a simple form you can try to use the Size from AABB button, this will try to match the shape of the collider to the shape of the GameObject to the shape of the mesh AABB box, if using this button is recommended to reset the transform of the GameObject since it will help get a more precise match.     
+For a more advanced simulation you can also change the static and dynamic friction of the collider as well as it's restitution.
+
+Colliders should be rendered as a green wireframe around the object, if you can't see the wireframe please check the section below on Physics rendering, also if the object has a mesh try rendering it in wireframe mode since it is possible that the collider is too small and it's inside the mesh itself.
 
 #### RigidBody  
 
