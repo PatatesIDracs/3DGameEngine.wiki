@@ -35,15 +35,22 @@ This window will allow you the change the basic configuration of the diferent el
 All the submenus are automaticly generated from the code but only a few of them have configuration options, currently you can manage the configuration of the Render, Window and the general Application, also in the Hardware and software tab you will find information about your current hardware and the libraries used in this Engine.
 
 
-## Loading files
+## Loading and Importing files
+The engine can load and import difrent files in its own format, currently the engine can only import .fbx, and .obj, files as meshes (it will not import elements that aren't meshes whit this files), and .png and .tga as textures.    
+In case the .fbx or .obj files uses some textures the engine will try to find them in the same directory as the .fbx file, if they are found the engine will import them as well.    
 
+Below there a quick list of the formats that the engine uses: 
+ * .jope - For complete scenes, the ones that the player save whit the engine.
+ * .pjope - Prefabs, used for imported .fbx or obj.
+ * .mjope - Meshes, one is created for evey mesh inside the .fbx or .obj file.
+ * .dds   - Used as default format for imported textures.
 
 
 ## GameObject edition
 
 
 ## Basic components
-
+Here you will find a list of the basic components, the ones present in the Assimgent_2.x releases and a brief description of them.
 
 
 
