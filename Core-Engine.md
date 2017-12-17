@@ -47,7 +47,14 @@ Below there a quick list of the formats that the engine uses:
 
 
 ## GameObject edition
+To edit a GameObject you must first select it, to do so you cna either click on it's name in the hierachy window or click on it's mesh(if it has one) on the screen.    
+When the object is selected a basic [Guizmo](https://github.com/CedricGuillemet/ImGuizmo) will appear to allow you to edit the GameObject transform, use the keys below to change which element of the transform you will modify.
 
+ * [W] - Position
+ * [E] - Rotation
+ * [R] - Scale
+
+In the properties window you can also modify the values of it's components.
 
 ## Basic components
 Here you will find a list of the basic components, the ones present in the Assimgent_2.x releases and a brief description of them.
