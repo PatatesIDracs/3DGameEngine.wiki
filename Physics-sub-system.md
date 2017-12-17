@@ -25,5 +25,7 @@ The RigidBody component is what will give the GameObject the possibility to act 
 Right now this component is very simple and it only allow to change it's mass and to make it dynamic or kinematic, setting it as kinematic will make it act as a collider, other dynamic objects will collide with it but they will not affect the kinematic object state.
 
 #### Distance joint   
+Distance joint components link two RigidBody between each other with a point to point constraint, note that a GameObject can't have a Distance joint without a RigidBody component, if you create a distance joint without a RigidBody the RigidBody will be automatically created.       
 
+The first object the distance joint has is the parent of the component, to get the second object and create the joint click on the Select button and then click on the 2 object (using both hierarchy window or the scene itself). Once the joint is created you can modify both the max distance and the minimum distance, the constraint will pull the objects apart when they are closer than the minimum distance and pull them together if they are further apart than the max distance.
 
