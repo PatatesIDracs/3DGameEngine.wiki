@@ -17,6 +17,24 @@ In the assets window will be displayed a list of all the files that the engine c
 
 The console window will display different messages explaing what the engine is doing internaly, mostly it will display errors. When loading a file there might appear a lot of WARNING messages, don't worry this is perfectly normal during the loading process, but take care when it happens when you are using the edition tools since it shouldn't.
 
+#### Hierarchy 
+The hierachy window will show all the GameObjects in the current scene with a Tree node notation. The GameObjects can be selected clicking on its name, the also can be expanding by clicking at the arrow next to the name to see the childs.
+
+#### Properties 
+The properties window will show the details of the currently selected GameObject, if there is no GameObject selected it will be empty.   
+Here you can modify it's name and also look at the components it has, add some components or modify the ones that it already has.
+
+
+#### Play and pause buttons
+This small group of buttons at the top of the screen manage the Game mode and Editor mode. When the PLay button is green it means that tha GameMode is activated and the display will change to the camera component that has activated their main camera state, also all other UI elements will disappear.    
+By clicking at the clock button the update time of the game mode will show, until the Assigment_3.x release this function is irrelevant since there are now elements that use the update time of the game.
+
+
+#### Configuration 
+This window will allow you the change the basic configuration of the diferent elements in the engine.   
+All the submenus are automaticly generated from the code but only a few of them have configuration options, currently you can manage the configuration of the Render, Window and the general Application, also in the Hardware and software tab you will find information about your current hardware and the libraries used in this Engine.
+
+
 ## Loading files
 
 
