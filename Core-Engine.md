@@ -59,7 +59,20 @@ In the properties window you can also modify the values of it's components.
 ## Basic components
 Here you will find a list of the basic components, the ones present in the Assimgent_2.x releases and a brief description of them.
 
+#### Transform
+Basic component for all GameObjects, it's always loaded, it defines the position, rotation and scale of the GameObject.
 
+#### Mesh (Geometry)
+Mesh selector, this will select the mesh that it's atach to the GameObject. Note that this component alone will not render the Mesh.
 
+#### Material (Texture)
+This will be used by the MeshRenderer to dispay the texture on top of the mesh if this last one has texture coords.
+
+#### MeshRenderer
+Will search for a Geometry and Texture components in the GameObject and use them to render it in the world.
+
+#### Camera 
+Camera to render the scene in the game mode (activated with the play button on top), in editor mode a ghost camera will be used to render the scene (so we can see the game cameras).   
+The camera has a Main camera checkbox, if it is checked it will mean that this is the camera that will be used  to redner in game mode, if no main camera is selected the ghost camera from the editor mode will be used as main camera.
 
 
